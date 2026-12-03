@@ -17,6 +17,15 @@ iOS source code for **Renpy HHG**, based on **Ren'Py 8.4.1**.
 2. Set your own **Team** and **Bundle Identifier** under **Signing & Capabilities**.
 3. Build and run (`Cmd + R`).
 
+## Website (`web/`)
+
+The `web/` directory contains the Node.js server (`web/web.js`) for the Renpy HHG website (homepage, `/help` powered by `web/log/help.txt`, `/privacy`, `/terms`, and a user feedback modal).
+
+```bash
+cd web
+node web.js   # listens on 127.0.0.1:8080 (or process.env.PORT)
+```
+
 ## License
 
 Released into the public domain under [The Unlicense](LICENSE) — free to use, modify, and distribute without any restrictions.

@@ -11,3 +11,6 @@ build/
 # Ren'Py runtime cache & saves
 base/game/cache/
 base/game/saves/
+
+# Website runtime messages
+web/log/messages.txt

@@ -1,0 +1,23 @@
+3/12 I'm about to take this app offline. I hope my other projects will have the chance to meet you all someday.
+all code:https://github.com/bison2018/renpy-hhg-ios 
+wellcome to Update hhg on apple store ^_^
+
+3/7 Android: RenPy HHG public launch on Google Play.
+
+2/7 Voice for In Her Service09350,Voice for Sara09
+
+26/4 ios1.3.1:.Add legacy simple translation mode,Simple layout
+
+15/4 Voice for Sara
+
+14/4 Voice for My Husband's Boss [Ch.3]
+
+11/4 ios1.3.1:Updated the translation feature, with special thanks to NaveenKrishnanC@F95 for providing this functionality.Updated the Terms of Use:9)This Ren’Py HHG application is a free, ad-free app intended for personal use only and must not be used for any commercial purposes.
+
+31/3 Voice for In Her Service [v0.91.01]
+
+30/3 ios1.2.1: Supports PC zip and Android apk files placed directly into the games folder, simplifying the workflow.
+
+25/3 android: fix a bug
+
+ios:Supports PC.zip and Android apk files placed directly into the games folder, simplifying the workflow.
