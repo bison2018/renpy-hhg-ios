@@ -8,6 +8,7 @@ iOS source code for **Renpy HHG**, based on **Ren'Py 8.4.1**.
 - You are free to **take this source code and publish it directly to the Apple App Store** yourself.
 - I hope it continues as a **non-profit, community/public-welfare project with no ads**.
 - **Translation API Note**: The project currently uses a free translation API. If you plan to monetize or have any commercial revenue, please **remove/disable that free translation API** or switch to **iOS's built-in system translation** instead.
+- **Credits**: The translation patch is from **NaveenKrishnanC@F95zone**.
 - **Code Quality Note**: I am not a professional programmer—much of the early code was handwritten and can be quite messy. You may want to use an AI coding assistant to help refactor or fix parts of it.
 
 ## Build
