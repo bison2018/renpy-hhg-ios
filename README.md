@@ -19,17 +19,12 @@ Open-source iOS source code for **Renpy HHG**, a Ren'Py-based visual novel launc
 
 ## Requirements & Build Setup
 
-> **Note:** Large precompiled Ren'Py iOS SDK binaries and engine files (`prebuilt/`, `Frameworks/`, `base/renpy/`, `base/lib/`) are excluded from this repository via `.gitignore`.
-
 1. **Prerequisites**:
    - macOS with Xcode installed
-   - [Ren'Py SDK](https://www.renpy.org/) (with iOS support / `renios`)
-2. **Restore SDK Binaries**:
-   - Use the Ren'Py Launcher to create/update an iOS Xcode project, then copy the generated `prebuilt/`, `Frameworks/`, `base/renpy/`, and `base/lib/` directories into this project root.
-3. **Configure Signing in Xcode**:
+2. **Configure Signing in Xcode**:
    - Open `1.xcodeproj` in Xcode.
    - Select your own **Team** (`DEVELOPMENT_TEAM`) and **Bundle Identifier** (`PRODUCT_BUNDLE_IDENTIFIER`) under **Signing & Capabilities**.
-4. **Build & Run**:
+3. **Build & Run**:
    - Connect an iOS device or select a simulator and build (`Cmd + R`).
 
 ## License

@@ -8,14 +8,6 @@ build/
 *.dSYM.zip
 *.dSYM
 
-# Ren'Py compiled & runtime files
-*.rpyc
-*.rpymc
+# Ren'Py runtime cache & saves
 base/game/cache/
 base/game/saves/
-
-# Ren'Py iOS SDK binaries & engine runtime (generate via Ren'Py Launcher)
-prebuilt/
-Frameworks/
-base/renpy/
-base/lib/
