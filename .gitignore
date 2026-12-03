@@ -1,0 +1,21 @@
+# macOS & Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Ren'Py compiled & runtime files
+*.rpyc
+*.rpymc
+base/game/cache/
+base/game/saves/
+
+# Ren'Py iOS SDK binaries & engine runtime (generate via Ren'Py Launcher)
+prebuilt/
+Frameworks/
+base/renpy/
+base/lib/
