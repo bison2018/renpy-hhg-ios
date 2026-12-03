@@ -4,7 +4,7 @@ iOS source code for **Renpy HHG**, based on **Ren'Py 8.4.1**.
 
 ## Notice & Maintenance
 
-- **Renpy HHG** will be **delisted from the Apple App Store at the end of December 2026**, as I am busy with other projects and no longer have time to maintain it (or maybe I just don't want to pay the $99 Apple Developer fee).
+- **Renpy HHG** will be **delisted from the Apple App Store at the end of December 2026**, as I am busy with other projects and no longer have time to maintain it.
 - You are free to **take this source code and publish it directly to the Apple App Store** yourself.
 - I hope it continues as a **non-profit, community/public-welfare project with no ads**.
 - **Translation API Note**: The project currently uses a free translation API. If you plan to monetize or have any commercial revenue, please **remove/disable that free translation API** or switch to **iOS's built-in system translation** instead.
